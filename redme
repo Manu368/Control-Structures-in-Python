@@ -1,0 +1,39 @@
+🧮 Program 1: Even or Odd Number Checker
+✔ Functionality
+
+This program:
+
+Takes a number as input from the user
+
+Converts the input value into an integer
+
+Checks whether the number is Even or Odd using modulus operator (%)
+
+Displays the result
+
+🧾 Example
+
+Enter a number: 10
+
+10 is an even number
+
+OR
+
+Enter a number: 7
+
+7 is an odd number
+
+🔢 Program 2: Sum of Numbers from 1 to 50
+✔ Functionality
+
+This program:
+
+Uses a loop to calculate sum of numbers from 1 to 50
+
+Stores the sum in a variable
+
+Displays the final sum result
+
+🧾 Example
+
+The sum of numbers from 1 to 50 is: 1275
